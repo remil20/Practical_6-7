@@ -2,8 +2,8 @@
 
 ## Student Information
 
-* **Name:** Khilan Mangukiya
-* **Enrollment Number:** 2054070500026
+* **Name:** Remil Sadariya
+* **Enrollment Number:** 2054070500035
 * **Subject:** Data Analytics Techniques (DAT)
 * **Task:** Practical 6_7
 
